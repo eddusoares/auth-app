@@ -1,0 +1,18 @@
+<div class="container">
+    <h1>Perfil</h1>
+    <div class="card-admin">
+        <div class="avatar">
+            <p>{{ avatarInitial() }}</p>
+        </div>
+        <div class="column-division">
+        <h3 class="titulo">{{ nameUser() }}</h3>
+        <p class="email">{{ currentUser() }}</p>
+        </div>
+    </div>
+    <hr>
+    <p>Lembrar usuário</p>
+    <div class="toggle" id="toggle" (click)="toggleRememberUser()">
+        <div class="toggle-circle" [class.active]="rememberUser()"></div>
+    </div>
+    <label for="toggle">Ativado</label>
+</div>

@@ -1,0 +1,92 @@
+.container {
+    width: 300px;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    background: rgb(46, 43, 56);
+    color: #f4eff8;
+}
+
+.card-admin {
+    display: flex;
+    flex-direction: row;
+    justify-content: gap;
+    height: 80px;
+    gap: 16px;
+
+    p, h3 {
+        margin: 0px;
+    }
+}
+
+.avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: rgb(212, 212, 253);
+    border: 1px solid rgb(45, 45, 122);
+
+    p {
+        color:rgb(45, 45, 122);
+        font-size: 40px;
+    }
+}
+
+.column-division {
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    gap: 4px;
+
+}
+
+.titulo {
+    font-weight: 500;
+    height: 20px;
+}
+
+.email {
+height: 10px;
+}
+
+label, p, .email {
+    color: rgb(206, 195, 173);
+}
+
+hr{
+    border: 0;
+    border-top: 1px solid antiquewhite;    
+    width: 100%;
+}
+
+.toggle {
+  width: 44px;
+  height: 24px;
+  border-radius: 12px;
+  background: #e0e0e0;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+  cursor: pointer;
+}
+
+.toggle-circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  transition: transform 0.2s;
+}
+
+.toggle-circle.active {
+  transform: translateX(20px);
+  background: white;
+}
+
+.toggle.active {
+  background: #534AB7;
+}
